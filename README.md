@@ -17,6 +17,10 @@ Browse ~900 live London cameras, plot them on an ASCII map of the city, draw a g
 cameras, watch congestion estimated live from image diffs, and run a four-pane "Situation Room"
 dashboard, all rendered in the terminal with no API key and no web browser.
 
+This is the terminal-first predecessor to [Provenance](https://github.com/011-sam-110/Provenance),
+which took the same idea (open camera and disruption feeds, no API key) to a browser-based global
+map. TrafficNerd stayed focused on London and the terminal; Provenance is the actively developed one.
+
 ## ✨ Features
 - **~900 live cameras** — browse, search (`/`) and view every TfL JamCam with VIM-style keys; camera images render inline on iTerm2 / Kitty-class terminals (OSC 1337 / Kitty graphics) and fall back to Unicode block-art anywhere else.
 - **Spatial map + heatmap** — an ASCII map of London plots all cameras by lat/lon (no tiles), each glyph colour-graded by a live congestion score.
