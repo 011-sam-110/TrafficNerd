@@ -17,7 +17,7 @@ Browse ~900 live London cameras, plot them on an ASCII map of the city, draw a g
 cameras, watch congestion estimated live from image diffs, and run a four-pane "Situation Room"
 dashboard, all rendered in the terminal with no API key and no web browser.
 
-This is the terminal-first predecessor to [Provenance](https://github.com/011-sam-110/Provenance),
+This is the terminal-first predecessor to [Provenance](https://provenance-online.com),
 which took the same idea (open camera and disruption feeds, no API key) to a browser-based global
 map. TrafficNerd stayed focused on London and the terminal; Provenance is the actively developed one.
 
